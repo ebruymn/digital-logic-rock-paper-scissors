@@ -32,7 +32,13 @@ Unlike conventional Arduino-based games, the winner is determined by physical di
 | Arduino Uno | Data acquisition and score tracking |
 | LEDs and Buzzers | Visual and audio feedback |
 | Push Buttons | Player inputs and reset control |
+## Proteus Circuit Design
 
+The circuit was designed and simulated in Proteus before physical implementation.
+
+![Proteus Circuit Schematic](proteus_schematic.png)
+
+*Figure 1. Digital logic circuit and Arduino integration.*
 ## System Architecture
 
 ```mermaid
