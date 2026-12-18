@@ -74,7 +74,15 @@ The first player to reach three points wins the game.
 - Customizable player names
 - Round reset and new game functionality
 - Hardware and software integration
+## Hardware Implementation
 
+The circuit was implemented on four breadboards using digital logic ICs, flip-flops, decoders and an Arduino Uno.
+
+<p align="center">
+  <img src="hardware_prototype.jpeg" width="500">
+</p>
+
+*Figure 2. Physical hardware prototype and Arduino integration.*
 ## Development and Testing
 
 The circuit was designed and simulated in Proteus before being implemented on four physical breadboards.
